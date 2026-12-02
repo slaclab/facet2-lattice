@@ -741,7 +741,7 @@ as1er[ref] = s1er
 
 lxtcav = 40.687*in2m
 
-xtcavf: lcavity, rf_frequency = 11424 * 1e6, type = "TRANS_DEFL", l = lxtcav/2, cavity_type = traveling_wave
+xtcavf: crab_cavity, rf_frequency = 11424 * 1e6, type = "TRANS_DEFL", l = lxtcav/2
 
 ! ==============================================================================
 ! BENDs
