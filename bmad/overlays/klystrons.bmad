@@ -3,29 +3,22 @@
 ! a bit less fancy than the LCLS equivalents, but good enough for now... (?)
 ! =============================================================================
 
-! constants for klystron power split
-! kps4 = 1/4 is the nominal 25% for a 4-structure klystron
-! kps3a/b are for when there are only 3 structures
-! one gets kps3a, theee other two receive kps3b
-kps4  = 0.25
-kps3a = 0.4142135623730951
-kps3b = 0.2928932188134525
-
+kps4  = 0.25 ! nominal 25% power frac for klystron with 4 equal-length structures
 
 ! =============================================================================
 ! L1F
 ! =============================================================================
 
 O_K11_1: overlay = {
-    K11_1B[phi0]:phase_deg/360, K11_1B[voltage]:ENLD_MEV*1e6*kps3a,
-    K11_1C[phi0]:phase_deg/360, K11_1C[voltage]:ENLD_MEV*1e6*kps3b,
-    K11_1D[phi0]:phase_deg/360, K11_1D[voltage]:ENLD_MEV*1e6*kps3b,
+    K11_1B[phi0]:phase_deg/360, K11_1B[voltage]:ENLD_MEV*1e6*0.399932675200,
+    K11_1C[phi0]:phase_deg/360, K11_1C[voltage]:ENLD_MEV*1e6*0.300033662400,
+    K11_1D[phi0]:phase_deg/360, K11_1D[voltage]:ENLD_MEV*1e6*0.300033662400,
     }, var = {phase_deg, ENLD_MEV}
 
 O_K11_2: overlay = {
-    K11_2A[phi0]:phase_deg/360, K11_2A[voltage]:ENLD_MEV*1e6*kps3a,
-    K11_2B[phi0]:phase_deg/360, K11_2B[voltage]:ENLD_MEV*1e6*kps3b,
-    K11_2C[phi0]:phase_deg/360, K11_2C[voltage]:ENLD_MEV*1e6*kps3b,
+    K11_2A[phi0]:phase_deg/360, K11_2A[voltage]:ENLD_MEV*1e6*0.297906478000,
+    K11_2B[phi0]:phase_deg/360, K11_2B[voltage]:ENLD_MEV*1e6*0.280790140494,
+    K11_2C[phi0]:phase_deg/360, K11_2C[voltage]:ENLD_MEV*1e6*0.421303381506,
     }, 
     var = {phase_deg, ENLD_MEV}
 
@@ -35,34 +28,34 @@ O_K11_2: overlay = {
 ! =============================================================================
 
 O_K11_4: overlay = {
-    K11_4A[phi0]:phase_deg/360, K11_4A[voltage]:ENLD_MEV*1e6*kps4,
-    K11_4B[phi0]:phase_deg/360, K11_4B[voltage]:ENLD_MEV*1e6*kps4,
-    K11_4C[phi0]:phase_deg/360, K11_4C[voltage]:ENLD_MEV*1e6*kps4,
-    K11_4D[phi0]:phase_deg/360, K11_4D[voltage]:ENLD_MEV*1e6*kps4,
+    K11_4A[phi0]:phase_deg/360, K11_4A[voltage]:ENLD_MEV*1e6*0.227107607592,
+    K11_4B[phi0]:phase_deg/360, K11_4B[voltage]:ENLD_MEV*1e6*0.227107607592,
+    K11_4C[phi0]:phase_deg/360, K11_4C[voltage]:ENLD_MEV*1e6*0.318677177224,
+    K11_4D[phi0]:phase_deg/360, K11_4D[voltage]:ENLD_MEV*1e6*0.227107607592,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K11_5: overlay = {
-    K11_5A[phi0]:phase_deg/360, K11_5A[voltage]:ENLD_MEV*1e6*kps4,
-    K11_5B[phi0]:phase_deg/360, K11_5B[voltage]:ENLD_MEV*1e6*kps4,
-    K11_5C[phi0]:phase_deg/360, K11_5C[voltage]:ENLD_MEV*1e6*kps4,
-    K11_5D[phi0]:phase_deg/360, K11_5D[voltage]:ENLD_MEV*1e6*kps4,
+    K11_5A[phi0]:phase_deg/360, K11_5A[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K11_5B[phi0]:phase_deg/360, K11_5B[voltage]:ENLD_MEV*1e6*0.191953422936,
+    K11_5C[phi0]:phase_deg/360, K11_5C[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K11_5D[phi0]:phase_deg/360, K11_5D[voltage]:ENLD_MEV*1e6*0.269348859021,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K11_6: overlay = {
-    K11_6A[phi0]:phase_deg/360, K11_6A[voltage]:ENLD_MEV*1e6*kps4,
-    K11_6B[phi0]:phase_deg/360, K11_6B[voltage]:ENLD_MEV*1e6*kps4,
-    K11_6C[phi0]:phase_deg/360, K11_6C[voltage]:ENLD_MEV*1e6*kps4,
-    K11_6D[phi0]:phase_deg/360, K11_6D[voltage]:ENLD_MEV*1e6*kps4,
+    K11_6A[phi0]:phase_deg/360, K11_6A[voltage]:ENLD_MEV*1e6*0.208056008440,
+    K11_6B[phi0]:phase_deg/360, K11_6B[voltage]:ENLD_MEV*1e6*0.291943991560,
+    K11_6C[phi0]:phase_deg/360, K11_6C[voltage]:ENLD_MEV*1e6*0.291943991560,
+    K11_6D[phi0]:phase_deg/360, K11_6D[voltage]:ENLD_MEV*1e6*0.208056008440,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K11_7: overlay = {
-    K11_7A[phi0]:phase_deg/360, K11_7A[voltage]:ENLD_MEV*1e6*kps4,
-    K11_7B[phi0]:phase_deg/360, K11_7B[voltage]:ENLD_MEV*1e6*kps4,
-    K11_7C[phi0]:phase_deg/360, K11_7C[voltage]:ENLD_MEV*1e6*kps4,
-    K11_7D[phi0]:phase_deg/360, K11_7D[voltage]:ENLD_MEV*1e6*kps4,
+    K11_7A[phi0]:phase_deg/360, K11_7A[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K11_7B[phi0]:phase_deg/360, K11_7B[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K11_7C[phi0]:phase_deg/360, K11_7C[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K11_7D[phi0]:phase_deg/360, K11_7D[voltage]:ENLD_MEV*1e6*0.191953422936,
     },
     var = {phase_deg, ENLD_MEV}
 
@@ -83,10 +76,10 @@ O_K12_1: overlay = {
     var = {phase_deg, ENLD_MEV}
 
 O_K12_2: overlay = {
-    K12_2A[phi0]:phase_deg/360, K12_2A[voltage]:ENLD_MEV*1e6*kps4,
-    K12_2B[phi0]:phase_deg/360, K12_2B[voltage]:ENLD_MEV*1e6*kps4,
-    K12_2C[phi0]:phase_deg/360, K12_2C[voltage]:ENLD_MEV*1e6*kps4,
-    K12_2D[phi0]:phase_deg/360, K12_2D[voltage]:ENLD_MEV*1e6*kps4,
+    K12_2A[phi0]:phase_deg/360, K12_2A[voltage]:ENLD_MEV*1e6*0.191953422936,
+    K12_2B[phi0]:phase_deg/360, K12_2B[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K12_2C[phi0]:phase_deg/360, K12_2C[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K12_2D[phi0]:phase_deg/360, K12_2D[voltage]:ENLD_MEV*1e6*0.269348859021,
     },
     var = {phase_deg, ENLD_MEV}
 
@@ -505,34 +498,34 @@ O_K18_8: overlay = {
     var = {phase_deg, ENLD_MEV}
 
 O_K19_1: overlay = {
-    K19_1A[phi0]:phase_deg/360, K19_1A[voltage]:ENLD_MEV*1e6*kps4,
-    K19_1B[phi0]:phase_deg/360, K19_1B[voltage]:ENLD_MEV*1e6*kps4,
-    K19_1C[phi0]:phase_deg/360, K19_1C[voltage]:ENLD_MEV*1e6*kps4,
-    K19_1D[phi0]:phase_deg/360, K19_1D[voltage]:ENLD_MEV*1e6*kps4,
+    K19_1A[phi0]:phase_deg/360, K19_1A[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_1B[phi0]:phase_deg/360, K19_1B[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_1C[phi0]:phase_deg/360, K19_1C[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_1D[phi0]:phase_deg/360, K19_1D[voltage]:ENLD_MEV*1e6*0.239070116235,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K19_2: overlay = {
-    K19_2A[phi0]:phase_deg/360, K19_2A[voltage]:ENLD_MEV*1e6*kps4,
-    K19_2B[phi0]:phase_deg/360, K19_2B[voltage]:ENLD_MEV*1e6*kps4,
-    K19_2C[phi0]:phase_deg/360, K19_2C[voltage]:ENLD_MEV*1e6*kps4,
-    K19_2D[phi0]:phase_deg/360, K19_2D[voltage]:ENLD_MEV*1e6*kps4,
+    K19_2A[phi0]:phase_deg/360, K19_2A[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_2B[phi0]:phase_deg/360, K19_2B[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_2C[phi0]:phase_deg/360, K19_2C[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_2D[phi0]:phase_deg/360, K19_2D[voltage]:ENLD_MEV*1e6*0.239070116235,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K19_3: overlay = {
-    K19_3A[phi0]:phase_deg/360, K19_3A[voltage]:ENLD_MEV*1e6*kps4,
-    K19_3B[phi0]:phase_deg/360, K19_3B[voltage]:ENLD_MEV*1e6*kps4,
-    K19_3C[phi0]:phase_deg/360, K19_3C[voltage]:ENLD_MEV*1e6*kps4,
-    K19_3D[phi0]:phase_deg/360, K19_3D[voltage]:ENLD_MEV*1e6*kps4,
+    K19_3A[phi0]:phase_deg/360, K19_3A[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_3B[phi0]:phase_deg/360, K19_3B[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_3C[phi0]:phase_deg/360, K19_3C[voltage]:ENLD_MEV*1e6*0.253643294588,
+    K19_3D[phi0]:phase_deg/360, K19_3D[voltage]:ENLD_MEV*1e6*0.239070116235,
     },
     var = {phase_deg, ENLD_MEV}
 
 O_K19_4: overlay = {
-    K19_4A[phi0]:phase_deg/360, K19_4A[voltage]:ENLD_MEV*1e6*kps4,
-    K19_4B[phi0]:phase_deg/360, K19_4B[voltage]:ENLD_MEV*1e6*kps4,
-    K19_4C[phi0]:phase_deg/360, K19_4C[voltage]:ENLD_MEV*1e6*kps4,
-    K19_4D[phi0]:phase_deg/360, K19_4D[voltage]:ENLD_MEV*1e6*kps4,
+    K19_4A[phi0]:phase_deg/360, K19_4A[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K19_4B[phi0]:phase_deg/360, K19_4B[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K19_4C[phi0]:phase_deg/360, K19_4C[voltage]:ENLD_MEV*1e6*0.269348859021,
+    K19_4D[phi0]:phase_deg/360, K19_4D[voltage]:ENLD_MEV*1e6*0.191953422936,
     },
     var = {phase_deg, ENLD_MEV}
 
